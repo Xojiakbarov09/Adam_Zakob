@@ -1,0 +1,99 @@
+@font-face {
+  font-display: swap; 
+  font-family: 'Red Hat Display';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/red-hat-display-v21-latin-regular.woff2') format('woff2');
+}
+@font-face {
+  font-display: swap; 
+  font-family: 'Red Hat Display';
+  font-style: normal;
+  font-weight: 500;
+  src: url('../fonts/red-hat-display-v21-latin-500.woff2') format('woff2');
+}
+@font-face {
+  font-display: swap;
+  font-family: 'Red Hat Display';
+  font-style: normal;
+  font-weight: 700;
+  src: url('../fonts/red-hat-display-v21-latin-700.woff2') format('woff2');
+}
+
+*{
+    text-decoration: none;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.containers {
+    max-width: 1110px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+body{
+  background-image: url(../images/h-h-bg.png);
+  background-repeat: no-repeat;
+  background-position: top right;
+}
+
+.actually-strong {
+  width: 50px;
+  height: 2px;
+  border-bottom: 2px solid #8643DC;
+  padding-bottom: 5px;
+  margin-bottom: 27px;
+}
+
+.portifolio-strong {
+  border-bottom: 2px solid black;
+  padding-bottom: 4px;
+}
+
+.div {
+  position: relative;
+}
+
+
+.mask1 {
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  mix-blend-mode: normal;
+  filter: blur(2.5px);
+}
+
+.mask2 {
+  position: absolute;
+  left: 60px;
+  top: 200px;
+  background: #C4C4C4;
+  border-radius: 15px;
+  mix-blend-mode: normal;
+  filter: blur(2.5px); 
+}
+
+.mask3 {
+    position: absolute;
+    left: 950px;
+    mix-blend-mode: normal;
+    filter: blur(2.5px); 
+}
+
+.mask4 {
+  position: absolute;
+  left: 800px;
+  top: 200px;
+  background: #C4C4C4;
+  border-radius: 15px;
+}
+
+.wrapper-blog {
+  background-image: url(../images/s1.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
